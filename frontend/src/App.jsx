@@ -13,7 +13,7 @@ import CheckOutPage from "./pages/CheckOutPage";
 import PaymenyPage from "./pages/PaymentPage";
 import AdminHome from "./components/admin/AdminHome";
 import ManageUsers from "./components/admin/ManageUsers";
-import ManageProducts from "./components/admin/manageProducts";
+import ManageProducts from "./components/admin/ManageProducts";
 import EditProductPage from "./components/admin/EditProductPage";
 import ManageOrders from "./components/admin/ManageOrders";
 

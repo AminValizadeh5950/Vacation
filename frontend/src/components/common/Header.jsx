@@ -1,6 +1,6 @@
 import React from 'react'
 import TopBar from '../layout/TopBar'
-import Navbar from './navbar'
+import Navbar from './Navbar'
 
 function Header() {
   return (
